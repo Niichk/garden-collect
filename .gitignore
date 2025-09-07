@@ -1,0 +1,15 @@
+﻿# Godot
+.import/
+.export/
+mono/
+# OS
+.DS_Store
+Thumbs.db
+# Build artifacts
+bin/
+# Android
+*.keystore
+.gradle/
+local.properties
+# Logs
+*.log
